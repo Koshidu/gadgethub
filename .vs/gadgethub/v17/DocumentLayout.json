@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\gadgethub\\gadgethub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB8FB154-2876-43B5-9CC3-9AB95E874262}|gadgethub\\gadgethub.csproj|d:\\gadgethub\\gadgethub\\gadgethub\\webservice1.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB8FB154-2876-43B5-9CC3-9AB95E874262}|gadgethub\\gadgethub.csproj|solutionrelative:gadgethub\\webservice1.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3867ACE8-BEEE-4A42-B3FD-A8D85E9CDB36}|data\\data.csproj|D:\\gadgethub\\gadgethub\\data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3867ACE8-BEEE-4A42-B3FD-A8D85E9CDB36}|data\\data.csproj|solutionrelative:data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58AD4AD1-3672-43D7-A1E4-21BAA93D8BCF}|business\\business.csproj|D:\\gadgethub\\gadgethub\\business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58AD4AD1-3672-43D7-A1E4-21BAA93D8BCF}|business\\business.csproj|solutionrelative:business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebService1.asmx.cs",
+              "DocumentMoniker": "D:\\gadgethub\\gadgethub\\gadgethub\\WebService1.asmx.cs",
+              "RelativeDocumentMoniker": "gadgethub\\WebService1.asmx.cs",
+              "ToolTip": "D:\\gadgethub\\gadgethub\\gadgethub\\WebService1.asmx.cs",
+              "RelativeToolTip": "gadgethub\\WebService1.asmx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:42:02.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\gadgethub\\gadgethub\\data\\Class1.cs",
+              "RelativeDocumentMoniker": "data\\Class1.cs",
+              "ToolTip": "D:\\gadgethub\\gadgethub\\data\\Class1.cs",
+              "RelativeToolTip": "data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:36:18.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\gadgethub\\gadgethub\\business\\Class1.cs",
+              "RelativeDocumentMoniker": "business\\Class1.cs",
+              "ToolTip": "D:\\gadgethub\\gadgethub\\business\\Class1.cs",
+              "RelativeToolTip": "business\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:35:52.055Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

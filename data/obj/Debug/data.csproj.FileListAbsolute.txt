@@ -1,0 +1,6 @@
+D:\gadgethub\gadgethub\data\bin\Debug\data.dll
+D:\gadgethub\gadgethub\data\bin\Debug\data.pdb
+D:\gadgethub\gadgethub\data\obj\Debug\data.csproj.AssemblyReference.cache
+D:\gadgethub\gadgethub\data\obj\Debug\data.csproj.CoreCompileInputs.cache
+D:\gadgethub\gadgethub\data\obj\Debug\data.dll
+D:\gadgethub\gadgethub\data\obj\Debug\data.pdb

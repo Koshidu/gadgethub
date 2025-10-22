@@ -1,0 +1,9 @@
+D:\gadgethub\gadgethub\business\bin\Debug\business.dll
+D:\gadgethub\gadgethub\business\bin\Debug\business.pdb
+D:\gadgethub\gadgethub\business\bin\Debug\data.dll
+D:\gadgethub\gadgethub\business\bin\Debug\data.pdb
+D:\gadgethub\gadgethub\business\obj\Debug\business.csproj.AssemblyReference.cache
+D:\gadgethub\gadgethub\business\obj\Debug\business.csproj.CoreCompileInputs.cache
+D:\gadgethub\gadgethub\business\obj\Debug\business.csproj.Up2Date
+D:\gadgethub\gadgethub\business\obj\Debug\business.dll
+D:\gadgethub\gadgethub\business\obj\Debug\business.pdb
